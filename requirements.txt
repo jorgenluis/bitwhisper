@@ -1,0 +1,11 @@
+# Core dependencies for BitWhisper v3.0.
+#
+# NOTE: the script itself also auto-installs any of these that are missing
+# on first run (see the DependencyGate class in bitwhisper.py), so this
+# file is provided mainly for `pip install -r requirements.txt` workflows,
+# reproducible environments, and CI.
+
+Pillow>=10.0.0
+numpy>=1.24.0
+opencv-python>=4.8.0
+imageio-ffmpeg>=0.4.9
