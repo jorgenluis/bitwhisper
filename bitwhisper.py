@@ -239,6 +239,7 @@ class TerminalFX:
         ╚═════╝ ╚═╝   ╚═╝    ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝╚══════╝╚═╝     ╚══════╝╚═╝  ╚═╝
 {TerminalFX.c('gray')}        ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 {TerminalFX.c('cyan')}        [ LSB-STEGANOGRAPHY MODULE  v3.0 ]  ::  {TerminalFX.c('yellow')}EDUCATIONAL USE ONLY{TerminalFX.c('cyan')}
+{TerminalFX.c('cyan')}        [ AUTHOR ]  ::  {TerminalFX.c('yellow')}DR. JORGE LUIS ZAMBRANO MARTINEZ, PH.D.{TerminalFX.c('cyan')}
 {TerminalFX.c('gray')}        ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{TerminalFX.c('reset')}
         """
         print(banner_ascii)
